@@ -1,0 +1,11 @@
+scenario,strategy,p50_us,p99_us,peak_buffer,snapshots,retransmitted_events
+small_gap,snapshot,5.166,10.084,12,300,0
+small_gap,hybrid,1.875,2.458,13,0,600
+burst,snapshot,9.166,14.709,48,300,0
+burst,hybrid,8.042,12.167,63,0,4800
+replay_pressure,snapshot,10.125,13.417,56,300,0
+replay_pressure,hybrid,10.125,17.084,56,300,0
+unrecoverable,snapshot,7.209,15.917,32,300,0
+unrecoverable,hybrid,7.25,20.5,32,300,0
+overflow,snapshot,8.666,10.833,64,300,0
+overflow,hybrid,8.667,18.75,64,300,0

@@ -1,0 +1,9 @@
+/reference
+/replay
+/depth/recover
+/marketpulse
+/checked
+*.txt
+__pycache__/
+*.dSYM/
+MarketPulse-RC.zip
